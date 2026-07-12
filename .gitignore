@@ -1,0 +1,7 @@
+.venv/
+qwen_model/
+datasets/
+__pycache__/
+*.pyc
+.vscode/
+output/checkpoint-*/
