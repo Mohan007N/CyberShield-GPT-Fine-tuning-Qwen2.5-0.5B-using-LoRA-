@@ -1,12 +1,12 @@
-import json
+# create_subset.py
 
 input_file = "datasets/cybersecurity_formatted.jsonl"
-output_file = "datasets/train_100.jsonl"
+output_file = "datasets/train_1000.jsonl"
 
 with open(input_file, "r", encoding="utf-8") as f:
     lines = f.readlines()
 
 with open(output_file, "w", encoding="utf-8") as f:
-    f.writelines(lines[:100])
+    f.writelines(lines[:1000])
 
-print("Created training subset with 100 samples.")
+print("1000 dataset created.")

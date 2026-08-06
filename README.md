@@ -1,56 +1,42 @@
-# 🛡️ CyberShield-GPT
+# CyberShield-Qwen-0.5B-LoRA
 
-CyberShield-GPT is a domain-specific Large Language Model built by fine-tuning **Qwen2.5-0.5B-Instruct** using **LoRA (Low-Rank Adaptation)** for cybersecurity question answering.
+CyberShield is a domain-specific Large Language Model fine-tuned on cybersecurity instruction data using LoRA.
+
+## Base Model
+
+Qwen2.5-0.5B-Instruct
 
 ## Features
 
-- Fine-tuned for cybersecurity
-- LoRA-based efficient training
-- CPU-compatible
-- Built using Hugging Face Transformers
-- Supports instruction-following
+- Cybersecurity Question Answering
+- LoRA Fine-tuning
+- Quantized INT8 Model
+- Hugging Face Compatible
+- CPU Friendly
+
+## Dataset
+
+Trendyol Cybersecurity Instruction Tuning Dataset
 
 ## Tech Stack
 
-- Python
 - PyTorch
 - Transformers
 - PEFT
 - TRL
-- Hugging Face Datasets
-
-## Project Structure
-
-```
-CyberShield-GPT/
-│
-├── datasets/
-├── qwen_model/
-├── output/
-├── download_model.py
-├── download_dataset.py
-├── prepare_dataset.py
-├── clean_dataset.py
-├── analyze_dataset.py
-├── train.py
-├── inference.py
-└── README.md
-```
+- Hugging Face
+- TensorBoard
 
 ## Training
 
-Base Model:
+100 Samples (v1)
 
-- Qwen2.5-0.5B-Instruct
+2000 Samples (v2)
 
-Method:
-
-- LoRA
-
-Dataset:
-
-- Trendyol Cybersecurity Instruction Tuning Dataset
+Future:
+5000+
+10000+
 
 ## Author
 
-Mohana Krishnan
+Mohan Krishnan
